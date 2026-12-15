@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LabKu | Peminjaman Laboratorium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HALAMAN UTAMA -->
+  <section id="homeView" class="home-page">
+    <header class="public-header">
+      <a class="public-brand" href="#">
+        <span class="brand-mark">LK</span>
+        <span>LabKu<small>LABORATORIUM KOMPUTER</small></span>
+      </a>
+      <nav class="public-nav">
+        <a href="#layanan">Layanan</a>
+        <a href="#alur">Alur Peminjaman</a>
+        <button class="btn primary" id="homeLogin">Masuk ke Sistem</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow-pill">SISTEM INFORMASI LABORATORIUM</span>
+          <h1>Peminjaman fasilitas lab jadi
+            <span>lebih mudah.</span>
+          </h1>
+          <p>
+            Ajukan peminjaman komputer dan perlengkapan
+            laboratorium secara online. Pantau status
+            pengajuan dan riwayat peminjaman dalam satu tempat.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary large" id="heroLogin">
+              Mulai Sekarang →
+            </button>
+            <a class="text-link" href="#alur">Pelajari alurnya ↓</a>
+          </div>
+          <div class="hero-points">
+            <span>✓ Pengajuan terdata</span>
+            <span>✓ Status transparan</span>
+            <span>✓ Inventaris terpantau</span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-glow"></div>
+          <div class="dashboard-mock">
+            <div class="mock-top">
+              <span>● ● ●</span>
+              <span>Dashboard LabKu</span>
+            </div>
+            <div class="mock-welcome">
+              <small>SELAMAT DATANG</small>
+              <h3>Ringkasan Laboratorium</h3>
+            </div>
+            <div class="mock-stats">
+              <div>
+                <span>Barang tersedia</span>
+                <b>48</b>
+              </div>
+              <div>
+                <span>Pengajuan</span>
+                <b>12</b>
+              </div>
+            </div>
+            <h4>Aktivitas terbaru</h4>
+            <div class="mock-row">Komputer Lab 1 <em>Menunggu</em></div>
+            <div class="mock-row">Proyektor Epson <em class="ok">Disetujui</em></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAYANAN -->
+      <section id="layanan" class="features-section">
+        <div class="section-intro">
+          <h2>Semua kebutuhan lab dalam satu sistem</h2>
+          <p>Proses yang lebih tertata untuk siswa, guru, dan petugas.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Data Inventaris</h3>
+            <p>Lihat daftar barang dan jumlah stok laboratorium.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Pengajuan Online</h3>
+            <p>Ajukan barang beserta tanggal peminjaman.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Persetujuan</h3>
+            <p>Petugas dapat menyetujui atau menolak pengajuan.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Laporan</h3>
+            <p>Pantau riwayat peminjaman dan pengembalian.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ALUR -->
+      <section id="alur" class="steps-section">
+        <div class="section-intro">
+          <h2>Alur peminjaman sederhana</h2>
+          <p>Ikuti tahapan berikut untuk menggunakan fasilitas lab.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step"><b>01</b><h3>Masuk akun</h3></div>
+          <div class="step"><b>02</b><h3>Pilih barang</h3></div>
+          <div class="step"><b>03</b><h3>Kirim pengajuan</h3></div>
+          <div class="step"><b>04</b><h3>Pantau status</h3></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="public-footer">
+      © 2026 LabKu - Sistem Peminjaman Laboratorium Komputer
+    </footer>
+  </section>
+
+  <!-- HALAMAN LOGIN -->
+  <section id="loginView" class="login-page hidden">
+    <button class="back-home" id="backHome">
+      ← Kembali ke halaman utama
+    </button>
+
+    <form id="loginForm" class="login-card">
+      <div class="brand-mark">LK</div>
+      <h1>Selamat datang kembali</h1>
+      <p class="muted">Masuk menggunakan akun yang telah terdaftar.</p>
+
+      <label>
+        Username
+        <input id="username" required placeholder="Masukkan username">
+      </label>
+
+      <label>
+        Password
+        <input id="password" type="password" required placeholder="Masukkan password">
+      </label>
+
+      <button class="btn primary full" type="submit">
+        Masuk ke Dashboard
+      </button>
+
+      <p id="loginError" class="error"></p>
+
+      <details class="demo-accounts">
+        <summary>Akun demo</summary>
+        <p>Admin: admin / admin123</p>
+        <p>Petugas: petugas / lab123</p>
+        <p>Guru: guru / guru123</p>
+        <p>Siswa: siswa / siswa123</p>
+      </details>
+    </form>
+  </section>
+
+  <!-- DASHBOARD -->
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark small">LK</span>
+        <div>
+          <b>LabKu</b>
+          <small>Sistem Peminjaman</small>
+        </div>
+      </div>
+
+      <div class="user-chip">
+        <div class="avatar" id="userInitial">U</div>
+        <div>
+          <b id="sideName">Pengguna</b>
+          <small id="sideRole">Role</small>
+        </div>
+      </div>
+
+      <nav id="navigation"></nav>
+      <button id="logoutBtn" class="btn logout">Keluar</button>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">SISTEM INFORMASI LABORATORIUM</p>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <span id="topName"></span>
+      </header>
+
+      <section id="content" class="content"></section>
+
+      <footer>
+        © 2026 LabKu - Peminjaman Laboratorium Komputer
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
